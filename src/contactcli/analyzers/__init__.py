@@ -1,2 +1,2 @@
-from .analyzer import FIELDS, ContactBoo
+from .analyzer import FIELDS, ContactBook
 __all__ = ["FIELDS", "ContactBook"]
